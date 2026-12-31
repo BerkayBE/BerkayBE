@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 300" role="img" aria-label="BerkayBE.">
+<rect width="1280" height="300" rx="14" fill="#b7b8b5"/>
+<clipPath id="c"><rect width="1280" height="300" rx="14"/></clipPath>
+<g clip-path="url(#c)"><path transform="translate(950 -62) scale(5.1)" d="M0 0H133V17H0Z M0 17H19V83H0Z M32 17H50V83H32Z M19 33H32V46H19Z M19 63H32V83H19Z M69 17H86V33H69Z M50 33H133V48H50Z M116 48H133V83H116Z M50 64H116V83H50Z" fill="#a9aaa7"/></g>
+<path transform="translate(72 89) scale(1.47)" d="M0 0H133V17H0Z M0 17H19V83H0Z M32 17H50V83H32Z M19 33H32V46H19Z M19 63H32V83H19Z M69 17H86V33H69Z M50 33H133V48H50Z M116 48H133V83H116Z M50 64H116V83H50Z" fill="#151515"/>
+<text x="320" y="177" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="76" font-weight="700" letter-spacing="-1.5" fill="#151515">BerkayBE</text>
+</svg>
